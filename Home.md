@@ -1,1 +1,1 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+Dit is de wiki van de profile card redesign!
